@@ -20,12 +20,16 @@ def multiply(a, b):
 
 
 def divide(a, b):
+    if b == 0:
+        raise ValueError("除數不可為 0")
     result = a / b
     history.append(result)
     return result
 
 
 def average(numbers):
+    if not numbers:
+        raise ValueError("無法計算空序列的平均值")
     return sum(numbers) / len(numbers)
 
 
